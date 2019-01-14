@@ -1,10 +1,15 @@
 # **软件安装配置**
+1. [RetDec安装过程](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
+1. [cmake手动升级](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#cmake%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7)
+1. [python升级且设置软链接](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#3%E4%BF%AE%E6%94%B9python%E8%BD%AF%E8%BF%9E%E6%8E%A5)
+
+
 # 1. RetDec安装过程
 RetDec是一个基于LLVM的可重定向的机器代码反编译器。<br>
 注：这家伙很耗内存和时间，需要20G内存，一个837KB的exe用了24分钟。<br>
 Regression ：[https://github.com/avast-tl/retdec](https://github.com/avast-tl/retdec) <br>
 1. 查看cmake版本>=3.6.1, $`cmake --version` ,[版本低则手动升级](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#cmake%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7)
-1. 查看python版本>=3.4, $`python -V`,版本低则升级且设置软连接 
+1. 查看python版本>=3.4, $`python -V`,[版本低则升级且设置软链接](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#3%E4%BF%AE%E6%94%B9python%E8%BD%AF%E8%BF%9E%E6%8E%A5)
 1. gcc >=5.4，$`gcc -v`
 1. 执行命令<br>
 $`sudo apt-get install build-essential git perl python3 bison flex libfl-dev autoconf automake libtool pkg-config m4 zlib1g-dev upx doxygen graphviz` <br>
