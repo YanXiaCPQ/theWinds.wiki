@@ -2,7 +2,7 @@
 1. [RetDec安装过程](https://github.com/YanXiaCPQ/theWinds/wiki#1-retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
 1. [cmake手动升级](https://github.com/YanXiaCPQ/theWinds/wiki#2-cmake%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7)
 1. [python升级且设置软链接](https://github.com/YanXiaCPQ/theWinds/wiki#3%E4%BF%AE%E6%94%B9python%E8%BD%AF%E8%BF%9E%E6%8E%A5)
-
+1. [Ubuntu16.4设置静态ip](https://github.com/YanXiaCPQ/theWinds/wiki#4ubuntu%E9%9D%99%E6%80%81ip)
 
 # 1. RetDec安装过程
 RetDec是一个基于LLVM的可重定向的机器代码反编译器。<br>
