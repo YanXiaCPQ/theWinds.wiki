@@ -1,0 +1,23 @@
+# **软件安装配置**
+# RetDec安装过程
+RetDec是一个基于LLVM的可重定向的机器代码反编译器。<br>
+注：这家伙很耗内存和时间，需要20G内存，一个837KB的exe用了24分钟。<br>
+Regression ：[https://github.com/avast-tl/retdec](https://github.com/avast-tl/retdec) <br>
+1. 查看cmake版本>=3.6.1, $`cmake --version` ,版本低则升级
+1. 查看python版本>=3.4, $`python -V`,版本低则升级且设置软连接 
+1. gcc >=5.4，$`gcc -v`
+1. 执行命令<br>
+$`sudo apt-get install build-essential git perl python3 bison flex libfl-dev autoconf automake libtool pkg-config m4 zlib1g-dev upx doxygen graphviz` <br>
+（注： 原regression中该命令包含cmake，但使用该命令只能升级到3.5.2，不符合要求故手动升级）
+1. Clone the repository: <br>
+    $`git clone https://github.com/avast-tl/retdec`
+1. $`cd retdec`
+1. $`mkdir build  retdec_install（准备安装的目录） && cd build`   
+1. $`cmake .. -DCMAKE_INSTALL_PREFIX= /home/...../retdec_install`  (安装目录绝对路径)  
+1. $`make -jN` (N is the number of CPU cores to use for parallel build)    40分钟
+1. $`make install `  30分钟<br>
+测试部分：
+1. $`cd ..`
+1. $`cd retdec_install/bin`
+1. $`python retdec-decompiler.py XXX.exe` <br>
+  安装文件中没有exe文件，需要手动添加，我用的是filezilla传输文件。注意用户权限问题，权限不足传输不了,最高权限设置:chomd -R 777 FileName
