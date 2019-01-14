@@ -56,3 +56,29 @@ ubuntu@user~:`PATH=/usr/bin:$PATH`
 
 现在输入`python --version`你就会发现python默认版本变为Python3.5了<br>
 [返回RetDec安装步骤](https://github.com/YanXiaCPQ/theWinds/wiki#1-retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
+
+
+# 4.**ubuntu静态IP**
+1. `ip addr`  （ipconfig的替代）【用来查看红色字体部分】
+> 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1<br>
+>     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00<br>
+>     inet 127.0.0.1/8 scope host lo<br>
+>        valid_lft forever preferred_lft forever<br>
+>     inet6 ::1/128 scope host <br>
+>        valid_lft forever preferred_lft forever<br>
+> 2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000<br>
+1. 设置静态ip，主要红色部分与上一步相同，其余部分主要拼写！！！<br>
+`vim /etc/network/interfaces`
+> auto ens33<br>
+> iface ens33 inet static<br>
+> address 192.168.60.6<br>
+> netmask 255.255.255.0<br>
+> gateway 192.168.60.2
+1. 设置DNS<br>
+`vi /etc/resolv.conf`
+> nameserver 8.8.4.4
+1. 重启网络<br>
+`service networking restart`<br>
+`sudo /etc/init.d/networking restart`<br>
+1. 偶尔需要升级apt<br>
+`sudo apt-get update`
