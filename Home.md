@@ -1,5 +1,5 @@
 # **软件安装配置**
-1. [RetDec安装过程](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
+1. [RetDec安装过程](https://github.com/YanXiaCPQ/theWinds/wiki#1-retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
 1. [cmake手动升级](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#cmake%E6%89%8B%E5%8A%A8%E5%8D%87%E7%BA%A7)
 1. [python升级且设置软链接](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#3%E4%BF%AE%E6%94%B9python%E8%BD%AF%E8%BF%9E%E6%8E%A5)
 
@@ -37,7 +37,7 @@ $`sudo apt-get install build-essential git perl python3 bison flex libfl-dev aut
 6. $`cmake --version` <br>
 参考文献：<br>
 [https://www.linuxidc.com/Linux/2018-09/154165.htm](https://www.linuxidc.com/Linux/2018-09/154165.htm)<br>
-[返回RetDec安装步骤](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
+[返回RetDec安装步骤](https://github.com/YanXiaCPQ/theWinds/wiki#1-retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
 
 
 # 3.**修改python软连接**
@@ -55,4 +55,4 @@ ubuntu@user~:`ln -s /usr/bin/python3.5 /usr/bin/python`
 ubuntu@user~:`PATH=/usr/bin:$PATH`
 
 现在输入`python --version`你就会发现python默认版本变为Python3.5了<br>
-[返回RetDec安装步骤](https://github.com/YanXiaCPQ/theWinds/wiki/Home/_edit#retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
+[返回RetDec安装步骤](https://github.com/YanXiaCPQ/theWinds/wiki#1-retdec%E5%AE%89%E8%A3%85%E8%BF%87%E7%A8%8B)
