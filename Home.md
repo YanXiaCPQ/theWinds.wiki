@@ -82,3 +82,5 @@ ubuntu@user~:`PATH=/usr/bin:$PATH`
 `sudo /etc/init.d/networking restart`<br>
 1. 偶尔需要升级apt<br>
 `sudo apt-get update`
+# 5.**Jupyter notebook 插件安装**
+`conda install -c conda-forge jupyter_contrib_nbextensions`
