@@ -6,7 +6,8 @@
 
 一路回车
 
-记事本打开隐藏文件.ssh/id_ras(可能后面还有个pub)，复制这段SSH密钥
+记事本打开隐藏文件.ssh/id_ras.pub，复制这段SSH密钥。<br>
+Linux 的在/root/.ssh/id_ras.pub
 
 打开你GitHub的设置界面，找到SSH and GPG keys这个选项之后，在网页右上角有一个添加新的`SSH keys`点击
 
