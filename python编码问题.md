@@ -18,7 +18,7 @@ py3只有两种数据类型：str和bytes；  str类型存unicode数据，bytse�
 Python 3最重要的新特性大概要算是对文本和二进制数据作了更为清晰的区分，不再会对bytes字节串进行自动解码。文本总是Unicode，由str类型表示，二进制数据则由bytes类型表示。Python 3不会以任意隐式的方式混用str和bytes，正是这使得两者的区分特别清晰。你不能拼接字符串和字节包，也无法在字节包里搜索字符串（反之亦然），也不能将字符串传入参数为字节包的函数（反之亦然）。
 #print('alvin'+u'yuan')#字节串和unicode连接 py2:alvinyuan
 print(b'alvin'+'yuan')#字节串和unicode连接 py3:报错 can't concat bytes to str
-
+![python3编码解码过程图](https://github.com/YanXiaCPQ/theWinds/blob/master/python3%E7%BC%96%E7%A0%81%E8%A7%A3%E7%A0%81%E8%BF%87%E7%A8%8B%E5%9B%BE.png)
 注意：无论py2，还是py3,与明文直接对应的就是unicode数据，打印unicode数据就会显示相应的明文(包括英文和中文)
 
 win的操作系统安装时是默认的gbk编码，而linux操作系统默认的是utf8编码。
