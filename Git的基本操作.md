@@ -45,15 +45,15 @@ Git 的工作就是创建和保存你的项目的快照及与之后的快照进�
 
 `git status` [-s 简短的输出]:查看项目当前状态<br>
 	状态值： <br>
-	？？：没有将文件添加到缓存<br>
-	AM：文件添加到缓存后又有改动。<br>
-	A：执行git add将文件添加到缓存<br>
+* 	？？：没有将文件添加到缓存<br>
+* 	AM：文件添加到缓存后又有改动。<br>
+* 	A：执行git add将文件添加到缓存<br>
 
 `git diff` : 查看执行git status 的结果的详细信息<br>
-	尚未缓存的改动：`git diff`<br>
-	查看已缓存的改动： `git diff --cached`<br>
-	查看已缓存的与未缓存的所有改动：`git diff HEAD`<br>
-	显示摘要而非整个 diff：`git diff –stat`<br>
+* 	尚未缓存的改动：`git diff`<br>
+* 	查看已缓存的改动： `git diff --cached`<br>
+* 	查看已缓存的与未缓存的所有改动：`git diff HEAD`<br>
+* 	显示摘要而非整个 diff：`git diff –stat`<br>
 
 `git status` 显示你上次提交更新后的更改或者写入缓存的改动， 而 `git diff` 一行一行地显示这些改动具体是啥
 
