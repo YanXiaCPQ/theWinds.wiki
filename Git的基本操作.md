@@ -1,3 +1,4 @@
+![github的基本操作思想图](https://github.com/YanXiaCPQ/theWinds/blob/master/python3%E7%BC%96%E7%A0%81%E8%A7%A3%E7%A0%81%E8%BF%87%E7%A8%8B%E5%9B%BE.png)
 1.git 与github连接
 
 在git bush 中输入
