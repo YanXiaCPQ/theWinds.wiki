@@ -25,6 +25,21 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 如果是json格式，用正则处理<br>
 
 # 3.解析库
-1. ## 正则
-1. ## XPath的使用
-1. ## BeautifulSoup的使用
+## 正则
+如果我们有一个字符串”a123b456b”，如果我们想匹配a和最后一个b之间的所有值而非a和第一个出现的b之间的值，可以用?来控制正则贪婪和非贪婪匹配的情况。<br>
+可以使用findall配合正则表达式<br>
+代码如下：<br>
+`import re`<br>
+`str = "a123b456b"`<br>
+`pattern = re.compile()` <br>#正则,可以添加一个属性re.S，匹配任意字符，包括换行符。可以同时匹配不同的字符，贪婪模式加括号或不加。最终返回一个list，里面是元组。如：`</a>.*?star”>(.*?)</p>.*?resfda>(.*?)` ,这里同时匹配了两个，组成元组返回。<br>
+- `print re.findall(r"a(.+?)b", str)`
+等价于`re.findall(pattern,str)`
+#输出['123']#?控制只匹配0或1个,所以只会输出和最近的b之间的匹配情况<br>
+- `print re.findall(r"a(.+)b", str)`<br>
+#输出['123b456']
+- `print re.findall(r"a(.*)b", str)`<br>
+#输出['123b456']
+
+## XPath的使用
+
+## BeautifulSoup的使用
