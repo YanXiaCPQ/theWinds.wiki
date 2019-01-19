@@ -59,8 +59,8 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 
 当find_ll返回一个列表a时，用`for i in a: print(i.string)`
 而不用`for i in range(0,len(a)): print(a.string)` 很奇怪的...前者还是bsObj，后者只是字符串了，字符串没有string方法
-解析json
-`import json`
-`jsobj = json.loads(response.body)`
-`comment = jsobj['comment']`
-`print(comment)`
+解析json<br>
+`import json`<br>
+`jsobj = json.loads(response.body)`<br>
+`comment = jsobj['comment']`<br>
+`print(comment)`<br>
