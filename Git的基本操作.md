@@ -1,5 +1,8 @@
 # 快速链接
-[从远程仓库只获取单个文件](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%A6%82%E4%BD%95%E4%BB%8E%E8%BF%9C%E7%A8%8B%E6%BA%90%E4%B8%BB%E6%9C%8D%E5%8A%A1%E5%99%A8updatecheckout%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6)
+1. [基本操作](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
+1. [分支管理](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#git-%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)
+1. [命令细节](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%91%BD%E4%BB%A4%E7%BB%86%E8%8A%82)
+1. [从远程仓库只获取单个文件](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%A6%82%E4%BD%95%E4%BB%8E%E8%BF%9C%E7%A8%8B%E6%BA%90%E4%B8%BB%E6%9C%8D%E5%8A%A1%E5%99%A8updatecheckout%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6)
 
 # 基本操作
 
