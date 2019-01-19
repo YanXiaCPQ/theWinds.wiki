@@ -49,4 +49,18 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 
 ## 3.3 BeautifulSoup的使用
 `html=urlopen(url)`<br>
-`bsObj=BeatuifulSoup(html,'lxml')`
+`bsObj=BeatuifulSoup(html,'lxml')`<br>
+`find_all(name,attrs,recursive,text,**kwargs)`<br>
+可以根据标签名，属性，内容查找文档
+1. 寻找标签所有信息：bsObj.find_all('div')
+1. 提取查到的所有的text='指定值'的文本：find_all(text='abc')
+1. 提取指定属性的值所在标签的所有信息:find_all(attrs={'id':'dfg'})
+1. 提取文本 bsObj.string
+
+当find_ll返回一个列表a时，用`for i in a: print(i.string)`
+而不用`for i in range(0,len(a)): print(a.string)` 很奇怪的...前者还是bsObj，后者只是字符串了，字符串没有string方法
+解析json
+`import json`
+`jsobj = json.loads(response.body)`
+`comment = jsobj['comment']`
+`print(comment)`
