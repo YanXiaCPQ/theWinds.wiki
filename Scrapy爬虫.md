@@ -25,7 +25,7 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 如果是json格式，用正则处理<br>
 
 # 3.解析库
-## 正则
+## 3.1正则
 如果我们有一个字符串”a123b456b”，如果我们想匹配a和最后一个b之间的所有值而非a和第一个出现的b之间的值，可以用?来控制正则贪婪和非贪婪匹配的情况。<br>
 可以使用findall配合正则表达式<br>
 代码如下：<br>
@@ -40,6 +40,13 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 - `print re.findall(r"a(.*)b", str)`<br>
 #输出['123b456']
 
-## XPath的使用
+## 3.2 XPath的使用
+1. 按层查找（定位）：/  从头开始如：/html/head/title
+1. 提取标签中的文本内容：/逐层标签名/text()
+1. 提取标签中的属性的值:@ 如：/a/@class
+1. 寻找所有的标签：//
+1. 定位：标签[@] 如：//li[@class='dfs']
 
-## BeautifulSoup的使用
+## 3.3 BeautifulSoup的使用
+`html=urlopen(url)`<br>
+`bsObj=BeatuifulSoup(html,'lxml')`
