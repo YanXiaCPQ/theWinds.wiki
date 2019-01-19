@@ -2,15 +2,15 @@
 读进IDE用decode(‘utf-8’),写出去用encode(‘utf-8’)
 1. 文本总是unicode,由str类型表示；二进制数据由bytes类型表示
 1. 文件编码：
-Python 3的字符是以bytes形式存储，也就是说如果要将字符写入硬盘，就必须对字符进行encode
+Python 3的字符是以bytes形式存储，也就是说如果要将字符写入硬盘，就必须对字符进行encode<br>
 将str写入文件 
-如果以‘w’模式写入，则要求写入的内容必须是str类型
-open(filename,’w’,encoding=’utf-8’)
-如果以‘wb’形式写入，则要求写入的内容必须是bytes类型。
-f=open(filename,'wb')
-f.write(text.encode()) #将str类型的text编码成bytes类型，才能完美写入
+- 如果以‘w’模式写入，则要求写入的内容必须是str类型<br>
+`open(filename,’w’,encoding=’utf-8’)`
+- 如果以‘wb’形式写入，则要求写入的内容必须是bytes类型。<br>
+`f=open(filename,'wb')`<br>
+`f.write(text.encode())` #将str类型的text编码成bytes类型，才能完美写入
 1. 网络编码
-网页编码和文件编码方法差不多，如下urlopen下载下来的网页read()且用decoding(‘utf-8’)解码，那就必须以‘w’的方式写入文件。
+网页编码和文件编码方法差不多，如下urlopen下载下来的网页read()且用decoding(‘utf-8’)解码，那就必须以‘w’的方式写入文件。<br>
 如果只是read()而不用encoding(‘utf-8’)进行编码，一定要以‘wb’方式写入
 
 爬虫 'utf-8' codec can't decode byte 0xbb in position 1054: invalid start byte
