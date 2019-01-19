@@ -25,6 +25,6 @@ str = req.text  # 返回字符串文本，可能是html形式,也可能是json�
 如果是json格式，用正则处理<br>
 
 # 3.解析库
-## 1. 正则
-## 1. XPath的使用
-## 1. BeautifulSoup的使用
+1. ## 正则
+1. ## XPath的使用
+1. ## BeautifulSoup的使用
