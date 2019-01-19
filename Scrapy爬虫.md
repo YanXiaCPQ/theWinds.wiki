@@ -1,4 +1,4 @@
-# 1.编码问题
+# 1. 编码问题
 读进IDE用decode(‘utf-8’),写出去用encode(‘utf-8’)
 1. 文本总是unicode,由str类型表示；二进制数据由bytes类型表示
 1. 文件编码：<br>
@@ -17,7 +17,7 @@ Python 3的字符是以bytes形式存储，也就是说如果要将字符写入�
 4. 爬虫 'utf-8' codec can't decode byte 0xbb in position 1054: invalid start byte<br>
 如果python中所要处理的字符串中包含中文，那么最好要搞懂所用字符的编码，是gbk/gb2312/gb18030，还是utf-8，否则容易出现乱码，以及此处的语法错误。逐个试。 
 
-# 2.网络库
+# 2. 网络库
 requests的使用<br>
 req = request.get(url) <br>
 str = req.text  # 返回字符串文本，可能是html形式,也可能是json形式<br>
