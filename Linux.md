@@ -22,7 +22,7 @@
 `../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`  
 `make`  
 `make install`  
-
+设置path优先级，gcc可以共存的
 
 
 
