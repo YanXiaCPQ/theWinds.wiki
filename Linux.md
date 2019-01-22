@@ -1,0 +1,28 @@
+# 1.centos
+## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
+报语法错误  
+`File "/usr/bin/yum", line 30`  
+    `except KeyboardInterrupt, e:`  
+                            `^`  
+`SyntaxError: invalid syntax`  
+这是因为yum依赖python2。解决方法：  
+'vi /usr/bin/yum'
+这个文件第1行的`#!/usr/bin/python`替换成`#!/usr/bin/python2`
+参考文献：https://typecodes.com/linux/python3caseyumbug.html
+
+## 1.2 gcc升级
+使用yum install gcc，其版本相当于没升级  
+解决方式：  
+`wget http://ftp.gnu.org/gnu/gcc/gcc-6.2.0/gcc-6.2.0.tar.bz2`  
+`tar jxf gcc-6.2.0.tar.bz2`  
+`cd gcc-6.2.0`  
+`./contrib/download_prerequisites`  
+`mkdir gcc-build-6.2.0`  
+`cd gcc-build-6.2.0/`  
+`../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`  
+`make`  
+`make install`  
+
+
+
+
