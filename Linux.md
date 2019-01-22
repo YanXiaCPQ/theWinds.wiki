@@ -29,7 +29,7 @@ echo $PATH 可以查看环境变量
 `../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`  
 `make`这一步相当漫长....    
 `make install`  
-设置path优先级，gcc可以共存的
+设置path优先级，gcc可以共存的  
 参考文献:https://blog.csdn.net/furzoom/article/details/53322510  
 
 
