@@ -27,7 +27,7 @@ echo $PATH 可以查看环境变量
 `mkdir gcc-build-6.2.0`  
 `cd gcc-build-6.2.0/`  
 `../configure -enable-checking=release -enable-languages=c,c++ -disable-multilib`  
-`make`  
+`make`这一步相当漫长....    
 `make install`  
 设置path优先级，gcc可以共存的
 
