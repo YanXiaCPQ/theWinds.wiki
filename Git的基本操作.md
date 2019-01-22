@@ -4,7 +4,7 @@
 1. [命令细节](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%91%BD%E4%BB%A4%E7%BB%86%E8%8A%82)
 1. [从远程仓库只获取单个文件](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%A6%82%E4%BD%95%E4%BB%8E%E8%BF%9C%E7%A8%8B%E6%BA%90%E4%B8%BB%E6%9C%8D%E5%8A%A1%E5%99%A8updatecheckout%E5%8D%95%E4%B8%AA%E6%96%87%E4%BB%B6)
 
-# 基本操作
+# 1.基本操作
 
 1.git 与github连接
 
@@ -78,7 +78,7 @@ Git 的工作就是创建和保存你的项目的快照及与之后的快照进�
 `git mv` : 用于移动或重命名一个文件、目录、软连接 <br>
 `git mv README  README.md`
 
-# Git 分支管理
+# 2.Git 分支管理
 创建分支<br>
 `git branch <branchname>`
 
@@ -97,7 +97,7 @@ Git 的工作就是创建和保存你的项目的快照及与之后的快照进�
 git pull 作用是，取回远程主机某个分支的更新，再与本地的指定分支合并。它的完整格式稍稍有点复杂。eg:$ git pull ##远程主机（origin） #远程分之(next)#：#本地分之(master)#
 如果远程分支是与当前分支合并，则冒号后面的部分可以省略。eg:$ git pull #远程主机(origin)#　 #远程分之(next)#　相当于1. $ git fetch origin   2.$git merge origin/next
 
-# 命令细节
+# 3.命令细节
 
 一、 github添加、删除远程仓库
 
