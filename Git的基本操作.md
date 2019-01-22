@@ -299,6 +299,10 @@ git pull <远程主机名> <远程分支>：<本地分支>
 
 如果远程分支是与当前分支合并，可以省略冒号后的内容
 
-# 如何从远程源主服务器update/checkout单个文件？
+# 4.如何从远程源主服务器update/checkout单个文件？
 `git fetch`<br>
 `git checkout origin/master -- path/to/file`  "path/to/file"直接写需要更新的文件路径，路径不需要再写远程主机的名字，直接写文件或文件夹的名字即可
+
+# 5.git bush显示中文问题
+针对`git status`: 输入  `git config --global core.quotepath false`  
+针对整个git bush，在option中设置utf-8  
