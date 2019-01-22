@@ -1,3 +1,8 @@
+设置path优先级  
+`export PATH=/usr/local/jdk/bin:$PATH`
+或  
+`export PATH=$PATH:/usr/local/jdk/bin`    
+
 # 1.centos
 ## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
 报语法错误  
