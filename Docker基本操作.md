@@ -31,3 +31,10 @@ aa97ba3292ce是容器的id
 ~$ `docker rm container_id`<br>
 ~$ `docker rmi image_id`
 
+# 报错信息
+run时报unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat /var/apps/Dockerfile: no such file or directory 错误。解决方式，新建一个Dockerfile文件即可。原因：  
+1、目录下的结构，项目的jar包和Dockerfile文件必须放在同一目录（以后研究是否可以分开放，名字是否可以更改），文件名字必须为Dockerfile。否则执行的时候可能会报一下异常：
+
+unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat /var/apps/Dockerfile: no such file or directory
+
+2、Dockerfile文件的创建，第一步是创建一个普通的文件，命名为Dockerfile。Dockerfile其实只是一个普通的文件，只是里面包含一些docker运行的指令。这一点一般都没有说明，对我这种开发兼运维的人来说真的很头疼，不知道怎么入手。如果执行build指令的时候没有新建Dockerfile也会报1中的异常。
