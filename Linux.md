@@ -5,6 +5,12 @@
 
 echo $PATH 可以查看环境变量  
 
+防火墙报错  
+关于ModuleNotFoundError: No module named ‘gi’  
+修改 vi /usr/sbin/firewalld  
+修改 vi /usr/bin/firewall-cmd  
+的#!/usr/bin/python变更为/usr/bin/python2  
+
 # 1.centos
 ## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
 报语法错误  
