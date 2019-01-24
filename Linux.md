@@ -5,15 +5,7 @@
 
 echo $PATH 可以查看环境变量  
 
-### 防火墙报错  
-关于ModuleNotFoundError: No module named ‘gi’  
-修改 vi /usr/sbin/firewalld  
-修改 vi /usr/bin/firewall-cmd  
-的#!/usr/bin/python变更为/usr/bin/python2  
-查看开放的端口
-重启防火墙
-关闭防火墙
-开启防火墙
+
 
 ### 基本常用命令
 统计文件个数：
@@ -52,6 +44,33 @@ echo $PATH 可以查看环境变量
 
 [html] view plain copy  
 `unzip -P passwork filename.zip` passwork是要解压的密码，这个不会有提示输入密码的操作  
+
+# 2. 防火墙
+## 2.1 firewalld的基本使用
+* 启动： `systemctl start firewalld`   
+* 关闭： `systemctl stop firewalld`   
+* 查看状态： `systemctl status firewalld`  
+* 开机禁用  ： `systemctl disable firewalld`   
+* 开机启用  ： `systemctl enable firewalld`   
+
+## 2.2 开启一个端口
+* 添加  
+`firewall-cmd --zone=public --add-port=xxx/tcp --permanent`    （--permanent永久生效，没有此参数重启后失效）
+xxx是端口号，下同
+* 重新载入  
+`firewall-cmd --reload`
+* 查看  
+`firewall-cmd --zone= public --query-port=xxx/tcp`  
+* 删除
+`firewall-cmd --zone= public --remove-port=xxx/tcp --permanent`  
+
+### 防火墙报错  
+关于ModuleNotFoundError: No module named ‘gi’  
+修改 `vi /usr/sbin/firewalld`  
+修改 `vi /usr/bin/firewall-cmd`  
+的#!/usr/bin/python变更为/usr/bin/python2  
+
+
 
 # 1.centos
 ## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
