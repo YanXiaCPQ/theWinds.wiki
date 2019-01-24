@@ -1,15 +1,23 @@
-设置path优先级  
+### 设置path优先级  
 `export PATH=/usr/local/jdk/bin:$PATH`  
 或  
 `export PATH=$PATH:/usr/local/jdk/bin`    
 
 echo $PATH 可以查看环境变量  
 
-防火墙报错  
+### 防火墙报错  
 关于ModuleNotFoundError: No module named ‘gi’  
 修改 vi /usr/sbin/firewalld  
 修改 vi /usr/bin/firewall-cmd  
 的#!/usr/bin/python变更为/usr/bin/python2  
+查看开放的端口
+重启防火墙
+关闭防火墙
+开启防火墙
+
+### 基本常用命令
+解压有密码： `unzip -P passwork filename.zip` passwork是要解压的密码，这个不会有提示输入密码的操作，也不需要引号。
+
 
 # 1.centos
 ## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
