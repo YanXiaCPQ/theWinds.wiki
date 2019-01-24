@@ -16,8 +16,42 @@ echo $PATH 可以查看环境变量
 开启防火墙
 
 ### 基本常用命令
-解压有密码： `unzip -P passwork filename.zip` passwork是要解压的密码，这个不会有提示输入密码的操作，也不需要引号。
+统计文件个数：
 
+
+# 1. 压缩与解压
+## 1.1方法一：用tar命令 对文件加密压缩和解压
+
+### 1.1.1压缩：
+
+[html] view plain copy  
+`tar -zcf - filename |openssl des3 -salt -k password | dd of=filename.des3`  
+
+此命令对filename文件进行加码压缩 生成filename.des3加密压缩文件， password 为加密的密码
+
+### 1.1.2解压：
+
+[html] view plain copy
+`dd if=filename.des3 |openssl des3 -d -k password | tar zxf -  `
+注意命令最后面的“-” 它将释放所有文件， -k password 可以没有，没有时在解压时会提示输入密码   
+
+## 1.2方法二：用zip命令对文件加密压缩和解压  
+
+### 1.2.1压缩  
+
+[html] view plain copy  
+`zip -re filename.zip filename` 回车，输入2次密码  
+
+[html] view plain copy  
+`zip -rP passwork filename.zip` filename passwork是要输入的密码  
+
+### 1.2.2解压： 
+
+[html] view plain copy  
+`unzip filename.zip` 按提示输入密码  
+
+[html] view plain copy  
+`unzip -P passwork filename.zip` passwork是要解压的密码，这个不会有提示输入密码的操作  
 
 # 1.centos
 ## 1.1python升级为pyhton3且建立软连接后，无法使用yum 
