@@ -99,4 +99,10 @@ xxx是端口号，下同
 设置path优先级，gcc可以共存的  
 参考文献:https://blog.csdn.net/furzoom/article/details/53322510  
 
-
+**空间不足解决**：  
+`No space left on device`  
+1. 先查看磁盘使用情况，找到空间不足的磁盘分区:  
+df -h  
+2. 去到该分区，使用命令查看文件空间占用情况，然后视情况删除大文件。  
+du -h --max-depth=1
+本次是 /root/ceotos-root 满了，里面有垃圾箱可以清除。
