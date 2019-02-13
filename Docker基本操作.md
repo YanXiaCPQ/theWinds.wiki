@@ -41,7 +41,7 @@ unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat
 
 
 # 基于容器制作镜像
->> 以docker + jupyter为例
+** 以docker + jupyter为例**
 1. docker pull ubuntu
 1. docker images
 1. docker run -it -p 9901:8888 cd6d8154f1e1 /bin/bash    [-p 9901:8888是端口映射][cd6d8154f1e1是镜像id]
@@ -58,10 +58,10 @@ unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat
 1. exit()
 1. apt-get install vim -y
 1. vim /root/.jupyter/jupyter_notebook_config.py
->> c.NotebookApp.ip='*'                       # 设置所有ip可以访问
->> c.NotebookApp.password = u'sha:ce...       # 刚才复制的那个密文'
->> c.NotebookApp.open_browser = False         # 禁止自动打开浏览器
->> c.NotebookApp.port =8888                   #指定打开的端口
+> * c.NotebookApp.ip='*'                       # 设置所有ip可以访问
+> * c.NotebookApp.password = u'sha:ce...       # 刚才复制的那个密文'
+> * c.NotebookApp.open_browser = False         # 禁止自动打开浏览器
+> * c.NotebookApp.port =8888                   #指定打开的端口
 1. nohup jupyter notebook --allow-root &
 1. ctrl+p ctrl+q 后台运行 
 
@@ -74,13 +74,13 @@ unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat
 1. docker ps 查看正在运行的容器
 1. docker commit -a "pqchen<888@qq.com>" -p -m "提交说明"  <容器ID或容器名> [<仓库名>[:<标签>]]    【制作镜像】
 
-## 分发镜像文件
+## 分发镜像文件 
 docker允许把镜像导入和导出，包括镜像的源属性信息和所有层存储为tar格式的打包文件，并在其他服务器导入该镜像，并运行。   
 
 ## 导出镜像  
-docker save -o nginx.tar nginx:latest  
+docker save -o nginx.tar nginx:latest   
 其中-o表示输出到文件，nginx.tar为目标文件，nginx:latest是源镜像名（name:tag）
 
 ## 导入镜像
-docker load -i nginx.tar
+docker load -i nginx.tar  
 其中-i表示从文件输入。会成功导入镜像及相关元数据，包括tag信息
