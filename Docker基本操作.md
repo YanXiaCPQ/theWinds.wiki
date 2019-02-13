@@ -38,3 +38,49 @@ run时报unable to prepare context: unable to evaluate symlinks in Dockerfile pa
 unable to prepare context: unable to evaluate symlinks in Dockerfile path: lstat /var/apps/Dockerfile: no such file or directory
 
 2、Dockerfile文件的创建，第一步是创建一个普通的文件，命名为Dockerfile。Dockerfile其实只是一个普通的文件，只是里面包含一些docker运行的指令。这一点一般都没有说明，对我这种开发兼运维的人来说真的很头疼，不知道怎么入手。如果执行build指令的时候没有新建Dockerfile也会报1中的异常。
+
+
+# 基于容器制作镜像
+>> 以docker + jupyter为例
+1. docker pull ubuntu
+1. docker images
+1. docker run -it -p 9901:8888 cd6d8154f1e1 /bin/bash    [-p 9901:8888是端口映射][cd6d8154f1e1是镜像id]
+1. apt-get update 更新源
+1. apt-get install wget
+1. cd /opt
+1. wget https://repo.anaconda.com/archive/Anaconda3-5.2.0-Linux-x86_64.sh [python3.6.5]
+1. bash Anaconda3-5.3.0-Linux-x86_64.sh
+1. source /root/.bashrc
+1. jupyter notebook --generate-config
+1. ipython
+1. from notebook.auth import passwd
+1. passwd()
+1. exit()
+1. apt-get install vim -y
+1. vim /root/.jupyter/jupyter_notebook_config.py
+>> c.NotebookApp.ip='*'                       # 设置所有ip可以访问
+>> c.NotebookApp.password = u'sha:ce...       # 刚才复制的那个密文'
+>> c.NotebookApp.open_browser = False         # 禁止自动打开浏览器
+>> c.NotebookApp.port =8888                   #指定打开的端口
+1. nohup jupyter notebook --allow-root &
+1. ctrl+p ctrl+q 后台运行 
+
+
+## 重新进入正在运行的容器
+1. docker ps 查看正在运行的容器
+1.  docker attach d48b21a7e439【容器id】
+
+## 基于容器制作镜像
+1. docker ps 查看正在运行的容器
+1. docker commit -a "pqchen<888@qq.com>" -p -m "提交说明"  <容器ID或容器名> [<仓库名>[:<标签>]]    【制作镜像】
+
+## 分发镜像文件
+docker允许把镜像导入和导出，包括镜像的源属性信息和所有层存储为tar格式的打包文件，并在其他服务器导入该镜像，并运行。   
+
+## 导出镜像  
+docker save -o nginx.tar nginx:latest  
+其中-o表示输出到文件，nginx.tar为目标文件，nginx:latest是源镜像名（name:tag）
+
+## 导入镜像
+docker load -i nginx.tar
+其中-i表示从文件输入。会成功导入镜像及相关元数据，包括tag信息
