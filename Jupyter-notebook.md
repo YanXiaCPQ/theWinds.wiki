@@ -13,7 +13,7 @@ c.NotebookApp.ip='*'
 c.NotebookApp.open_browser = False  
 c.NotebookApp.password = u'sha:ce...刚才复制的那个密文'  
 c.NotebookApp.port =8882 #随便指定一个端口  
-c.NotebookApp.default_url = '/root'  # 修改jupyter打开默认路径  
+c.NotebookApp.notebook_dir = '/root'  # 修改jupyter打开默认路径  
 c.NotebookApp.allow_remote_access = True  # 不加的话，可能会报`socket.gaierror: [Errno -2] Name or service not known`错误，但实际上是`KeyError: 'allow_remote_access'`错误  
 后台启动  
 nohup jupyter notebook --allow-root &   
