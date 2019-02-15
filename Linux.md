@@ -106,3 +106,13 @@ df -h
 2. 去到该分区，使用命令查看文件空间占用情况，然后视情况删除大文件。  
 du -h --max-depth=1  
 本次是 /root/ceotos-root 满了，里面有垃圾箱可以清除。
+
+linux清理缓存的命令  
+查看缓存的命令
+
+　　free -m
+
+清理缓存的命令　  
+echo 1 > /proc/sys/vm/drop_caches  
+echo 2 > /proc/sys/vm/drop_caches  
+echo 3 > /proc/sys/vm/drop_caches  
