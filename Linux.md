@@ -107,7 +107,7 @@ df -h
 du -h --max-depth=1  
 本次是 /root/ceotos-root 满了，里面有垃圾箱可以清除。
 
-linux清理缓存的命令  
+# linux清理缓存的命令  
 查看缓存的命令
 
 　　free -m
