@@ -116,3 +116,9 @@ du -h --max-depth=1
 echo 1 > /proc/sys/vm/drop_caches  
 echo 2 > /proc/sys/vm/drop_caches  
 echo 3 > /proc/sys/vm/drop_caches  
+
+# ping外网
+## 配置DNS指向
+vim /etc/resolv.conf  
+nameserver 202.101.172.35  
+nameserver 8.8.4.4  
