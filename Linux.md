@@ -117,6 +117,59 @@ echo 1 > /proc/sys/vm/drop_caches
 echo 2 > /proc/sys/vm/drop_caches  
 echo 3 > /proc/sys/vm/drop_caches  
 
+
+# **ubuntu静态IP**
+1. `ip addr`  （ipconfig的替代）【用来查看红色字体部分】
+> 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1<br>
+>     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00<br>
+>     inet 127.0.0.1/8 scope host lo<br>
+>        valid_lft forever preferred_lft forever<br>
+>     inet6 ::1/128 scope host <br>
+>        valid_lft forever preferred_lft forever<br>
+> 2: ens33: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000<br>
+2. 设置静态ip，主要红色部分与上一步相同，其余部分主要拼写！！！<br>
+`vim /etc/network/interfaces`
+> auto ens33<br>
+> iface ens33 inet static<br>
+> address 192.168.60.6<br>
+> netmask 255.255.255.0<br>
+> gateway 192.168.60.2
+3. 设置DNS<br>
+`vi /etc/resolv.conf`
+> nameserver 8.8.4.4
+4. 重启网络<br>
+`service networking restart`<br>
+`sudo /etc/init.d/networking restart`<br>
+5. 偶尔需要升级apt<br>
+`sudo apt-get update`
+
+# **Centos7 静态IP**
+[root@localhost ~]# cat /etc/sysconfig/network-scripts/ifcfg-ens33  
+HWADDR=00:0C:29:77:B5:48  
+TYPE=Ethernet  
+PROXY_METHOD=none  
+BROWSER_ONLY=no  
+BOOTPROTO=static  
+#BOOTPROTO=dhcp  
+DEFROUTE=yes  
+IPV4_FAILURE_FATAL=no  
+IPV6INIT=yes  
+IPV6_AUTOCONF=yes  
+IPV6_DEFROUTE=yes  
+IPV6_FAILURE_FATAL=no   
+IPV6_ADDR_GEN_MODE=stable-privacy  
+NAME=ens33  
+UUID=1fdd4879-f949-49c9-afd0-dbbb561acb98  
+DEVICE=ens33  
+ONBOOT=yes  
+
+DNS1=202.101.172.35  
+DNS2=8.8.4.4  
+IPADDR=192.168.60.3  
+NETMASK=255.255.255.0  
+GATEWAY=192.168.60.2  
+**ZONE=public**  
+
 # ping外网
 ## 配置DNS指向
 vim /etc/resolv.conf  
