@@ -36,25 +36,18 @@ c.NotebookApp.browser = 'chrome'
 可能会进入虚拟环境(base)，使用`conda deactivate`退出即可。插件不生效，则重启一下机器即可。
 **1. Collapsible headings**  
 放下/收起notebook的某些内容
-
 **2. Notify**  
 Notify功能就能在任务处理完后及时向你发送通知
-
 **3. Codefolding**  
 折叠代码
-
 **4. tqdm_notebook**  
 显示进度条
-
 **5. %debug**
 调试代码，直接跳到错误的地方
-
 **6. Table of Contents**  
 自动生成目录
-
-**7. freeze**
+**7. freeze**  
 冻结
-
 **8. ScrollDown**  
 **9. AutoSaveTime**   
 **10 .Variable Inspector**  
