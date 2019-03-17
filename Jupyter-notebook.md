@@ -51,3 +51,14 @@ Notify功能就能在任务处理完后及时向你发送通知
 
 **6. Table of Contents**  
 自动生成目录
+
+**7. freeze**
+冻结
+
+**8. ScrollDown**  
+**9. AutoSaveTime**   
+**10 .Variable Inspector**  
+扩展收集所有已定义的变量并将其显示在浮动窗口中。 扩展程序也可拖动，可调整大小，可折叠  
+**11. ExecuteTime**  
+**12. Hide input all**  
+收起所有代码  
