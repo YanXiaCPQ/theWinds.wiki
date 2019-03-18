@@ -196,3 +196,54 @@ $ passwd
 $ passwd <user_name>
 
 回车后直接输入新密码即可。
+
+# 定时任务crontab 
+**列出crontab文件** 
+crontab -l
+
+**编辑crontab文件**
+crontab -e
+
+**删除crontab文件**
+crontab -r
+
+**恢复crontab文件**
+crontab <filename>
+
+### 任务添加格式 :  
+*　　*　　*　　*　　*　　command  
+分　 时　 日　  月　  周　  命令  
+第1列表示分钟1～59  每分钟用*或者 */1表示  
+第2列表示小时0～23（0表示0点）  
+第3列表示日期1～31  
+第4列表示月份1～12  
+第5列标识号星期0～6（0表示星期天）  
+第6列要执行的命令  
+
+crontab文件的例子：  
+30 21 *  *  *  systemctl restart httpd.service  
+表示每晚21:30重启apache。  
+
+45 4 1,10,22  *  * systemctl restart httpd.service  
+表示每月1、10、22日的4 : 45重启apache。  
+
+10 1 * * 6,0 systemctl restart httpd.service  
+表示每周六、周日的1 : 10重启apache。  
+
+0,30 18-23 * * * systemctl restart httpd.service  
+表示在每天18 : 00至23 : 00每隔30分钟重启apache。
+
+0 23 * * 6 systemctl restart httpd.service  
+表示星期六晚上11点重启apache。
+
+* */1 * * * systemctl restart httpd.service  
+每一小时重启apache
+
+* 23-7/1 * * * systemctl restart httpd.service  
+晚上11点到早上7点之间，每隔一小时重启apache
+
+0 11 4 * mon-wed systemctl restart httpd.service  
+每月的4号与每周一到周三的11点重启apache
+
+0 4 1 jan * systemctl restart httpd.service  
+表示一月一号的4点重启apache
