@@ -58,8 +58,8 @@ NETMASK=255.255.255.0
 GATEWAY=192.168.60.2  
 **ZONE=public**   
 重启网络  
-`service networking restart`  
-`sudo /etc/init.d/networking restart`  
+`systemctl restart network`  
+
 ## ping外网  
 配置DNS指向  
 vim /etc/resolv.conf  
