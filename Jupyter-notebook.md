@@ -7,7 +7,25 @@ jupyter notebook图标（快捷方式）--属性--“快捷方式”选项卡--�
 - Codefolding in Editor
 - Freeze
 - AutoSaveTime
-### 6.1.2 Linux下
+### 6.1.2 Linux下  
+wget https://repo.anaconda.com/archive/Anaconda3-5.2.0-Linux-x86_64.sh [python3.6.5]  
+bash Anaconda3-5.3.0-Linux-x86_64.sh  
+source /root/.bashrc  
+jupyter notebook --generate-config  
+ipython  
+from notebook.auth import passwd  
+passwd()  
+exit()  
+apt-get install vim -y  
+vim /root/.jupyter/jupyter_notebook_config.py  
+c.NotebookApp.ip='*' # 设置所有ip可以访问  
+c.NotebookApp.password = u'sha:ce... # 刚才复制的那个密文'  
+c.NotebookApp.open_browser = False # 禁止自动打开浏览器  
+c.NotebookApp.port =8888 #指定打开的端口  
+nohup jupyter notebook --allow-root &  
+ctrl+p ctrl+q 后台运行  
+
+
 vim ~/.jupyter/jupyter_notebook_config.py   
 c.NotebookApp.ip='*'  
 c.NotebookApp.open_browser = False  
