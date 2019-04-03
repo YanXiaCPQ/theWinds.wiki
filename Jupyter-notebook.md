@@ -15,13 +15,12 @@ jupyter notebook --generate-config
 ipython  
 from notebook.auth import passwd  
 passwd()  
-exit()  
-apt-get install vim -y  
-vim /root/.jupyter/jupyter_notebook_config.py  
-c.NotebookApp.ip='*' # 设置所有ip可以访问  
-c.NotebookApp.password = u'sha:ce... # 刚才复制的那个密文'  
-c.NotebookApp.open_browser = False # 禁止自动打开浏览器  
-c.NotebookApp.port =8888 #指定打开的端口  
+exit()   
+vim /root/.jupyter/jupyter_notebook_config.py`  
+`c.NotebookApp.ip='*' # 设置所有ip可以访问`   
+`c.NotebookApp.password = u'sha:ce... # 刚才复制的那个密文'`   
+`c.NotebookApp.open_browser = False # 禁止自动打开浏览器`  
+`c.NotebookApp.port =8888 #指定打开的端口 `  
 nohup jupyter notebook --allow-root &  
 ctrl+p ctrl+q 后台运行  
 
