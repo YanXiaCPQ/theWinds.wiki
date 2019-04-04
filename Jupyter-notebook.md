@@ -50,6 +50,7 @@ c.NotebookApp.browser = 'chrome'
 ## 6.3 Jupyter notebook 插件安装 
 `conda install -c conda-forge jupyter_contrib_nbextensions`  
 `conda install -c conda-forge jupyter_nbextensions_configurator`  
+`conda install yapf 代码美化（小锤子 crtl+L）`  
 可能会进入虚拟环境(base)，使用`conda deactivate`退出即可。插件不生效，则重启一下机器即可。
 **1. Collapsible headings**  
 放下/收起notebook的某些内容  
