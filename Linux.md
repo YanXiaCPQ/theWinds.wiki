@@ -32,7 +32,7 @@
 `sudo apt-get update`
 
 ## **Centos7 静态IP**
-[root@localhost ~]# cat /etc/sysconfig/network-scripts/ifcfg-ens33  
+[root@localhost ~]# cat /etc/sysconfig/network-scripts/ifcfg-ens33  【注意，'='两边不能有空格】
 HWADDR=00:0C:29:77:B5:48  
 TYPE=Ethernet  
 PROXY_METHOD=none  
