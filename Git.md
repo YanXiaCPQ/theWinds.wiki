@@ -1,3 +1,7 @@
+# 参考链接
+https://backlog.com/git-tutorial/cn/intro/intro2_2.html  
+https://www.liaoxuefeng.com/wiki/896043488029600  
+
 # 快速链接
 1. [基本操作](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
 1. [分支管理](https://github.com/YanXiaCPQ/theWinds/wiki/Git%E7%9A%84%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C#git-%E5%88%86%E6%94%AF%E7%AE%A1%E7%90%86)
