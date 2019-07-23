@@ -1,3 +1,5 @@
+（图文详情请看前面的.pdf文件）
+
 从最新版本的linux系统开始，默认的是 Mariadb而不是mysql！这里依旧以mysql为例进行展示  
 1、先检查系统是否装有mysql  
 `rpm -qa | grep mysq`  
